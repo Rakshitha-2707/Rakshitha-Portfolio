@@ -1,79 +1,106 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
+# Rakshitha M | Frontend Developer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-2026-blue?logo=react](https://img.shields.io/badge/React-2026-blue?logo=react)" />   \<img src="[https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript](https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript)" />   \<img src="[https://img.shields.io/badge/Vite-Powered-646CFF?logo=vite](https://img.shields.io/badge/Vite-Powered-646CFF?logo=vite)" />   \<img src="[https://img.shields.io/badge/Responsive-Design-success](https://img.shields.io/badge/Responsive-Design-success)" /> \</p>
 
-Currently, two official plugins are available:
+## 👋 About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Hi! I'm **Rakshitha**, a Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
 
-## React Compiler
+I have professional experience developing enterprise applications using React.js, JavaScript, REST APIs, and UI/UX engineering practices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Previously, I worked at **Bosch Global Software Technologies**, contributing to frontend development, reusable UI components, dashboards, and responsive interfaces.
 
-## Expanding the ESLint configuration
+I'm continuously learning and exploring modern frontend technologies to build better digital experiences.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 About This Project
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+This repository contains my personal portfolio website, developed to showcase my technical skills, professional experience, and projects.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Built With
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- React.js
+- TypeScript
+- Vite
+- HTML5
+- CSS3
+- Lucide React
+- Google Fonts
 
+## ✨ Features
+
+- Responsive design for desktop, tablet, and mobile.
+- Modern and minimal user interface.
+- About Me section.
+- Technical skills showcase.
+- Professional experience section.
+- Featured projects.
+- Contact and social media links.
+- Smooth scrolling navigation.
+
+## 🛠️ Tech Stack
+
+| Category         | Technologies                     |
+| ---------------- | -------------------------------- |
+| Frontend         | React.js, TypeScript, JavaScript |
+| Web Technologies | HTML5, CSS3                      |
+| UI/UX            | Figma, Balsamiq                  |
+| Visualization    | Recharts                         |
+| Tools            | Git, GitHub, VS Code, Jenkins    |
+| Development      | Vite, REST APIs                  |
+
+## 📂 Project Structure
+
+```text
+Rakshitha-Portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 💻 Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Clone this repository:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/Rakshitha-2707/Rakshitha-Portfolio.git
 ```
-=======
-# Rakshitha-Portfolio
->>>>>>> fe5ad49cff4d580eca039d1585a758f3e4c9e558
+
+Navigate to the project:
+
+```bash
+cd Rakshitha-Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 📬 Connect With Me
+
+- **GitHub:** [Rakshitha-2707](https://github.com/Rakshitha-2707)
+- **Email:** [rakshithamunikrishna@gmail.com](mailto\:rakshithamunikrishna@gmail.com)
+- **LinkedIn:** [Add your LinkedIn profile URL]
+
+---
+
+\<p align="center">
+&#x20; Designed and developed with ❤️ by \<strong>Rakshitha M\</strong>
+\</p>
